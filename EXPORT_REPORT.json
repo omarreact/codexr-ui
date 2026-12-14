@@ -1,0 +1,57 @@
+{
+  "tool": "Web Audit Studio ExactNext",
+  "version": "2.1.0",
+  "mode": "exact-next",
+  "source": "https://codexrui.com/",
+  "createdAt": "2026-12-14T17:28:56.724Z",
+  "totals": {
+    "pages": 164,
+    "assets": 1067,
+    "bytes": 181654598,
+    "failed": 8,
+    "sources": 0
+  },
+  "externalAssets": [
+    "https://vercel.live/_next-live/feedback/feedback.js",
+    "https://va.vercel-scripts.com/v1/script.debug.js",
+    "https://randomuser.me/api/portraits/$%7Be%7D/$%7Bt%7D.jpg"
+  ],
+  "failed": [
+    {
+      "url": "https://codexrui.com/beacon.js",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/nx.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/ny.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/pz.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/py.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/nz.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/px.png",
+      "reason": "HTTP 404"
+    },
+    {
+      "url": "https://codexrui.com/previews/glassy-login-v2/assets/assets/image.png",
+      "reason": "HTTP 404"
+    }
+  ],
+  "warnings": [
+    "3 file(s) come from other websites and still load from the internet.",
+    "8 file(s) could not be downloaded."
+  ]
+}
